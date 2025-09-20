@@ -1,1 +1,1 @@
-# str-benchmark
+# Benchmark comparativo de StringBuilder e String
